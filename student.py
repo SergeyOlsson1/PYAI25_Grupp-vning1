@@ -105,4 +105,5 @@ def read_students():
 ###########################################
 if __name__ == "__main__":
     # Här i skriver ni all kod för att testköra funktionerna ni skapar!
+    print("test")
     pass
